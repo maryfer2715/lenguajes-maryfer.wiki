@@ -1,4 +1,4 @@
-#abstraccion
+#                                               Abstraccion
 ##Primer problema de abstraccion
 
 Se desea hacer una aplicación  que nos ayude a calcular el IMC dados el peso y la altura
